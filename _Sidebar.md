@@ -11,3 +11,5 @@
 [ping](The-ping-command)
 
 [whois](The-whois-command)
+
+[find](the-find-command)
