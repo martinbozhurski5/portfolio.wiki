@@ -25,3 +25,5 @@ For example, to display the directory tree of the C:\Windows folder with file na
 
 tree C:\Windows /F /T
 This would display a tree structure of the C:\Windows folder with file names and sizes. The "/F" option displays the names of files, and the "/T" option displays file sizes.
+
+![image](https://github.com/martinbozhurski5/portfolio/assets/148116147/81fd9e87-3edb-496f-b58f-5e175e0f39e2)
