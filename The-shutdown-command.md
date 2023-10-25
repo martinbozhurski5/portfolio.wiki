@@ -6,7 +6,7 @@ Open Start.
 Search for Command Prompt, right-click the top result, and select the Run as administrator option.
 Type the following command to gracefully shut down the device after one minute and press Enter: shutdown /s
 Type the following command to shut down the device after a specific time and press Enter: shutdown /s /t TIME
-In the command, replace TIME for the second to wait before the device begins the shutdown process. For example, this command turns off the computer after five seconds: shutdown /s /t 5
+In the command, replace TIME for the second to wait before the device begins the shutdown process. For example, this command turns off the computer after five seconds: `shutdown /s /t 5`
 
 _Quick tip: You can also use "0" for the time to turn off the device immediately. If the time is greater than zero, then the /f option will be applied automatically.
 
