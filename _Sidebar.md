@@ -9,3 +9,5 @@
 [shutdown](The-shutdown-command)
 
 [ping](The-ping-command)
+
+[whois](The-whois-command)
