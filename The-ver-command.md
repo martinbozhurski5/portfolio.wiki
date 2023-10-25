@@ -6,8 +6,8 @@ Below you can see the command’s output for different versions of Windows OS.
 
 On Windows 7 it just prints the build number:
 
-_c_:\>ver
-Microsoft Windows [Version 6.1.7601]_
+c_:\>ver
+Microsoft Windows [Version 6.1.7601]
 
 
 On Windows XP:
