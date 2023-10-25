@@ -19,7 +19,9 @@ Pathname – This parameter is where you will specify the location that you want
 Find’s Syntax
 Like every tool in windows, you will need to know how to enter your commands. The syntax below is the perfect model.
 
-FIND [SWITCH] "String" [Pathname/s]
+`FIND [SWITCH] "String" [Pathname/s]`
+
+
 Depending on your command, you will receive one of three %errorlevel%  responses.
 
 _**0 – The string you were searching for was found.**_
