@@ -12,4 +12,6 @@
 
 [whois](The-whois-command)
 
-[find](the-find-command)
+[find](The-find-command)
+
+[query](The-query-command)
