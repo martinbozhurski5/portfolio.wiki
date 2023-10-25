@@ -6,4 +6,4 @@
 
 [netstat](The-netstat-command)
 
-[shutdown] (The-shutdown-command)
+[shutdown](The-shutdown-command)
