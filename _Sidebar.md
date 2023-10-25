@@ -1,6 +1,6 @@
 # Navigation
 
-[Home paage](Home)
+[Home page](Home)
 
 [Ipconfig](The-IPconfig-command)
 
