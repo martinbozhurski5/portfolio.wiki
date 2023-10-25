@@ -15,7 +15,9 @@ Open the Command Prompt.
 Type “ping” in the black box and hit the space bar.
 Type the IP address you’d like to ping (e.g., 192.XXX.X.X).
 Review the ping results displayed.
-For Macs, follow the same cadence by opening Network Utility and inputting the hostname or IP address you’d like to ping.
+
+
+**For Macs, follow the same cadence by opening Network Utility and inputting the hostname or IP address you’d like to ping.**
 
 **For Linux, open Terminal. You can also use the traceroute command to review the different IP addresses your request routes through. To do this, simply:**
 
