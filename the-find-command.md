@@ -5,9 +5,13 @@
 As with every command prompt based tool in Windows, there are certain switches and parameters you will need to know in order to use the tools effectively. These are listed and explained below.
 
 `/v` – This switch will show any lines that don’t contain the string of words you specified.
+
 `/c` – This switch tells the find tool to count how many lines contain your search terms.
+
 `/n` – This switch shows the numbers that correspond with the lines.
+
 `/i` – This switch tells find to ignore the case of text you are searching for.
+
 In addition to these switches, there are two parameters which you can specify with this tool.
 
 "String" – The string will be the words you are searching for in your documents. You must always remember to keep this secrtion surrounded by quotation marks, otherwise your command will return an error.
