@@ -2,4 +2,4 @@
 
 [Home paage](Home)
 
-[Ipconfig] (The-IPconfig-command)
+[Ipconfig](The-IPconfig-command)
