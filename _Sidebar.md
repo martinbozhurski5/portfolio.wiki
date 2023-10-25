@@ -16,6 +16,8 @@
 
 [query](The-query-command)
 
+[ver](The-ver-command)
+
 [systeminfo](The-systeminfo-command)
 
 [tree](The-treee-command)
