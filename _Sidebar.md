@@ -15,3 +15,5 @@
 [find](The-find-command)
 
 [query](The-query-command)
+
+[tree](The-treee-command)
