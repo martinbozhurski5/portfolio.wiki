@@ -1,13 +1,13 @@
 # The ver command
 
-er command prints the version of the Windows OS running on the computer. This command does not have any options/switches.
+**_Ver_** command prints the version of the Windows OS running on the computer. This command does not have any options/switches.
 
 Below you can see the command’s output for different versions of Windows OS.
 
 On Windows 7 it just prints the build number:
 
-c:\>ver
-Microsoft Windows [Version 6.1.7601]
+_c_:\>ver_
+_Microsoft Windows [Version 6.1.7601]_
 
 
 On Windows XP:
