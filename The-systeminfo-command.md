@@ -18,3 +18,7 @@ When you type systeminfo in the command prompt and hit enter, it provides variou
 The command can be customized using various switches. For example, the /FO switch is used to format the output into a certain format (like CSV, LIST, or TABLE), and the /NH switch is used to remove the column header from the output.
 
 The syntax for using the systeminfo command is:
+
+`systeminfo [/s Computer [/u Domain\User [/p Password]]] [/fo {TABLE|LIST|CSV}] [/nh]`
+
+![image](https://github.com/martinbozhurski5/portfolio/assets/148116147/8ff52e65-0c06-4164-a7c7-d6d89dfab3e3)
