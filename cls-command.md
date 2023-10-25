@@ -2,9 +2,10 @@
 
 ## Cls is a internal command found inside windows command interpreter cmd, that is used for clearing the console window.
 
-Description of the Command :
+## Description of the Command :
 
 **CLS : Clears the screen.**
+
 *Note –*
 In order to obtain the above text execute the cls /? command on cmd.
 
