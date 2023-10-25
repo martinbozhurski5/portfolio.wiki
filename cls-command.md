@@ -4,14 +4,14 @@
 
 Description of the Command :
 
-CLS : Clears the screen.
-Note –
+**CLS : Clears the screen.**
+*Note –*
 In order to obtain the above text execute the cls /? command on cmd.
 
 Using Command :
 The command serves only one purpose, and that is to clear the output screen. For doing so execute the command without any parameters.
 
-Example –
+*Example –*
 For this example, we would be using the following console window.
 
 ![image](https://github.com/martinbozhurski5/portfolio/assets/148116147/a20f2d01-c43c-4ed7-a1de-7a96316b0fc0)
