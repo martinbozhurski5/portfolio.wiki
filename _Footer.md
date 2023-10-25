@@ -1,2 +1,2 @@
-_### Martin Bozhurski, 2023_
-_### All Copyrights Reserved_
+* _ Martin Bozhurski, 2023_
+* _All Copyrights Reserved_
